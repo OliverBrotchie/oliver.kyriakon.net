@@ -1,13 +1,16 @@
-# Oliver Brotchie.
+# Oliver Brotchie
 
-=> /oliver.png
+=> me.png A photo at my mum's wedding.
 
-Welcome to my blog! I write about tech minimalism and Orthodoxy. Please find a list of my articles, my RSS feed and links to find me elsewhere below.
+Software engineer by trade, luddite by inclination, Orthodox at heart. Articles, feeds, and links to find me elsewhere are below.
 
 ## Links.
 
-My blog:
+=> https://github.com/oliverbrotchie
+=> mailto:oliver@kyriakon.net
 
-=> blog/index.gmi
+## Articles.
+
+I have removed my blog for the time being, check back soon!
 
 + May God Bless you. +
