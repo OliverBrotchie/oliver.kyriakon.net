@@ -54,9 +54,7 @@ A software developer from Edinburgh with a background in systems programming and
 - **Heriot-Watt University (September 2017 - July 2021)** - BSc Computer Science.
 - **George Heriot's School (2012-2017)** - Scottish Highers in Computer Science, Mathematics, Physics, English and Latin.
 
-<hr style="height:2px;border:none;background-color:#e0e0e0;margin-bottom:70px" />
-
-<hr style="height:2px;border:none;background-color:#e0e0e0;"/>
+<div class="page-break"></div>
 
 ## Relevant Experience
 - **Founding Engineer at Kyriakon (July 2026 - Present)** - [**kyriakon.net**](https://kyriakon.net/) - Developing a privacy-focused hosting platform for the Orthodox Christian community, providing infrastructure for private email, websites, Gemini capsules, Git repositories and encrypted password stores. The project emphasises simplicity, sustainability, open-source software and user privacy. - *Rust, C, OpenBSD, Terraform*.
