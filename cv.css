@@ -1,16 +1,18 @@
-@page { size: A4; margin: 27.75pt 46.71pt 28pt; }
+@page { size: A4; margin: 27.75pt 46.3pt 28pt; }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body { font-family: Arial, Arimo, sans-serif; font-size: 9.48pt; line-height: 14.22pt; color: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 h1, h2 { font-weight: 700; break-after: avoid; }
 /* The source's -27px is tuned for Obsidian's export margin. */
-h1 { font-size: 15.334pt; line-height: 23pt; margin: 0 0 6.7pt !important; }
-h2 { font-size: 13.859pt; line-height: 20.79pt; margin: 15.5pt 0 6.7pt; }
+h1 { font-size: 15.334pt; line-height: 23pt; margin: 1pt 0 5.7pt !important; }
+h2 { font-size: 13.859pt; line-height: 20.79pt; margin: 14.5pt 0 6.7pt; }
 p, ul { margin: 0; }
 ul { padding-left: 15.81pt; }
-li { margin: 0 0 1.57pt; break-inside: avoid; }
+li { margin: 0 0 1.3pt; break-inside: avoid; }
 li:last-child { margin-bottom: 0; }
 li::marker { color: #999; }
-hr { height: 1.185pt; background: #e0e0e0; border: 0; margin: 18.4pt 0 0; }
+hr { height: 1.185pt; background: #e0e0e0; border: 0; margin: 17.4pt 0 0; }
 a { color: #008cff; text-decoration: underline; }
 .page-break { break-before: page; }
+.page-break + h2 { margin-top: 16.5pt; }
+li > ul { padding-left: 21.81pt; }
